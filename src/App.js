@@ -1,24 +1,33 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { Fragment } from "react";
+import Header from "./components/Header";
+import Home from "./components/Home";
+import About from "./components/About";
+import Contact from "./components/Contact";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Fragment>
+      <Header title="React Styling Showcase" />
+
+      <Home
+        heading="Build Beautiful React Websites"
+        description="This project demonstrates multiple styling techniques and props usage in React."
+      />
+
+      <About
+        heading="Why Choose Our Approach?"
+        paragraph="We use modern React patterns and clean component structure."
+        features={[
+          "Inline Styling",
+          "CSS Classes",
+          "CSS Modules",
+          "Styled Components",
+          "Reusable Components"
+        ]}
+      />
+
+      <Contact />
+    </Fragment>
   );
 }
 
