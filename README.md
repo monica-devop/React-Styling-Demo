@@ -171,12 +171,5 @@ This project is open source and available under the MIT License.
 - [ ] Expand component library
 - [ ] Add more styling examples
 - [ ] Include accessibility improvements
-- [ ] Add E2E testing with Cypress
 
-## 📞 Support
 
-For questions or issues, please open an issue in the repository or contact the maintainers.
-
----
-
-**Happy Styling! 🎨**
